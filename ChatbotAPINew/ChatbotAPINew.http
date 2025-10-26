@@ -1,0 +1,6 @@
+@ChatbotAPINew_HostAddress = http://localhost:5255
+
+GET {{ChatbotAPINew_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
